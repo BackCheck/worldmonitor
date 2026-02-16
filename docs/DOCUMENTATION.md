@@ -11,6 +11,10 @@ AI-powered real-time global intelligence dashboard aggregating news, markets, ge
 
 ![World Monitor Dashboard](../new-world-monitor.png)
 
+> **📊 Data Collection**: For detailed information about data sources, APIs, and collection methods, see **[DATA_COLLECTION.md](./DATA_COLLECTION.md)**
+
+---
+
 ## Platform Variants
 
 World Monitor runs two specialized variants from a single codebase, each optimized for different monitoring needs:
